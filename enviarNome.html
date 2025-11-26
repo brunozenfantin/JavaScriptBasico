@@ -1,0 +1,11 @@
+<input id="nome" type="text" placeholder="Digite seu nome:">
+<button onclick="mostrar()">Clique aqui!</button>
+
+<p id="mensagem" ></p>
+
+<script>
+    function mostrar() {
+        let nome = document.getElementById("nome").value;
+        document.getElementById("mensagem").innerText = "Olá, " + nome
+    }
+</script>

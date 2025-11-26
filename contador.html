@@ -1,0 +1,18 @@
+<p id="contador">0</p>
+<button onclick="somar()">+</button>
+<button onclick="subtrair()">-</button>
+
+<script>
+    let numero = 0;
+
+    function somar() {
+        numero++;
+        document.getElementById("contador").innerText = numero;
+    }
+    
+    function subtrair() {
+        numero--;
+        document.getElementById("contador").innerText = numero;
+    }
+
+</script>
